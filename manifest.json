@@ -1,0 +1,10 @@
+{
+  "id": "vault-entity-linker",
+  "name": "Vault Entity Linker",
+  "version": "0.2.0",
+  "minAppVersion": "1.5.0",
+  "description": "Creates entity notes from configurable source metadata paths and rewrites recognized metadata fields as entity links.",
+  "author": "Vault Agent",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
